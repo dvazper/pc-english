@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ultimate Build • i5‑14600KF + RTX 5060 Ti</title>
+  <meta name="description" content="Premium PC build landing: all parts, images, specs, and transparent pricing." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    :root {{ --brand:#0ea5e9; --brand-2:#7c3aed; }}
+    .gradient-hero {{ background:
+      radial-gradient(1200px 600px at 100% -10%, rgba(124,58,237,.12), transparent 60%),
+      radial-gradient(900px 500px at -30% 100%, rgba(14,165,233,.12), transparent 60%);
+    }}
+    .hero-img {{ aspect-ratio: 16/10; object-fit: contain; background: #0b1020; border-radius:1rem; }}
+    .shadow-soft {{ box-shadow: 0 10px 30px rgba(0,0,0,.06); }}
+    .card-hover:hover {{ transform: translateY(-4px); transition: .25s ease; }}
+    .price-badge {{ font-weight:700; color: var(--bs-primary); }}
+    .pill {{ border:1px solid rgba(0,0,0,.08); border-radius:999px; padding:.25rem .6rem; font-size:.85rem; }}
+    .spec-grid > * {{ border-radius:.75rem; }}
+    .sticky-cta {{ position:sticky; top:64px; z-index: 50; }}
+    .gallery img {{ aspect-ratio: 16/10; object-fit: cover; border-radius:.75rem; }}
+    .brand-btn {{ background: linear-gradient(135deg, var(--brand), var(--brand-2)); color:#fff; }}
+    .brand-btn:hover {{ opacity:.92; color:#fff; }}
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+        <span class="badge text-bg-primary">PC</span> <strong>Ultimate Build</strong>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#specs">Specs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#why">Why</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item ms-lg-3">
+            <button id="themeToggle" class="btn btn-sm btn-outline-secondary"><i class="bi bi-moon-stars me-1"></i> Theme</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="top" class="py-5 gradient-hero">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <span class="text-uppercase fw-bold text-primary small">Intel LGA1700 • ATX 3.1 Ready</span>
+          <h1 class="display-5 fw-bold lh-1 mt-2">Intel Core i5‑14600KF + MSI RTX 5060 Ti</h1>
+          <p class="text-body-secondary mt-3">High‑FPS 1080p/1440p gaming, creator‑friendly performance, ultra‑fast Gen4 storage and native PCIe 5.0 power. Built to look clean and run cool.</p>
+          <div class="d-flex gap-2 flex-wrap mt-3">
+            <a href="#specs" class="btn brand-btn shadow-soft"><i class="bi bi-box-seam me-2"></i>Explore Specs</a>
+            <a href="#gallery" class="btn btn-outline-primary"><i class="bi bi-images me-2"></i>See Gallery</a>
+            <span class="pill">DDR5‑5600 • 16GB (2×8)</span>
+            <span class="pill">NVMe Gen4 1TB</span>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <img src="imagenes/hero-case.jpg" class="w-100 hero-img shadow-soft" alt="Tempered glass ARGB case hero">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="specs" class="py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <h2 class="fw-bold">Components & Transparent Pricing</h2>
+            <p class="text-body-secondary">Per‑part prices and a live estimator. Swap upgrades below to preview totals.</p>
+            <div class="row row-cols-1 row-cols-md-2 g-4 mt-1">
+              <!-- CPU -->
+              <div class="col">
+                <div class="card h-100 shadow-sm card-hover">
+                  <img src="imagenes/cpu-i5-14600kf.jpg" class="card-img-top" alt="Intel Core i5‑14600KF">
+                  <div class="card-body">
+                    <h5 class="card-title">CPU — Intel Core i5‑14600KF</h5>
+                    <p class="card-text small text-body-secondary">14 cores (6P+8E) up to 5.4GHz. Top‑tier gaming and smooth creation.</p>
+                  </div>
+                  <div class="card-footer bg-body d-flex justify-content-between align-items-center">
+                    <span class="price-badge">214.99</span>
+                    <span class="badge text-bg-light">KF (no iGPU)</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Motherboard -->
+              <div class="col">
+                <div class="card h-100 shadow-sm card-hover">
+                  <img src="imagenes/mobo-asus-tuf-b760-plus-wifi.jpg" class="card-img-top" alt="ASUS TUF B760‑PLUS WiFi">
+                  <div class="card-body">
+                    <h5 class="card-title">Motherboard — ASUS TUF B760‑PLUS WiFi</h5>
+                    <p class="card-text small text-body-secondary">Robust VRMs, Wi‑Fi, M.2 heatsinks and friendly BIOS.</p>
+                  </div>
+                  <div class="card-footer bg-body d-flex justify-content-between align-items-center">
+                    <span class="price-badge">168.90</span>
+                    <span class="badge text-bg-light">PCIe 5.0 • 2.5G LAN</span>
+                  </div>
+                </div>
+              </div>
+              <!-- RAM -->
+              <div class="col">
+                <div class="card h-100 shadow-sm card-hover">
+                  <img src="imagenes/ram-kingston-fury-beast-ddr5.jpg" class="card-img-top" alt="Kingston DDR5">
+                  <div class="card-body">
+                    <h5 class="card-title">Memory — Kingston FURY Beast DDR5 5600 (16GB, 2×8)</h5>
+                    <p class="card-text small text-body-secondary">Fast, stable DDR5 with an easy path to 32GB later.</p>
+                  </div>
+                  <div class="card-footer bg-body d-flex justify-content-between align-items-center">
+                    <span class="price-badge">87.99</span>
+                    <span class="badge text-bg-light">CL40 • XMP</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Cooler -->
+              <div class="col">
+                <div class="card h-100 shadow-sm card-hover">
+                  <img src="imagenes/cooler-forgeon-solarian.jpg" class="card-img-top" alt="Forgeon Solarian">
+                  <div class="card-body">
+                    <h5 class="card-title">CPU Cooler — Forgeon Solarian (2×120mm)</h5>
+                    <p class="card-text small text-body-secondary">Quiet dual‑fan tower keeps boosts steady, no AIO needed.</p>
+                  </div>
+                  <div class="card-footer bg-body d-flex justify-content-between align-items-center">
+                    <span class="price-badge">39.99</span>
+                    <span class="badge text-bg-light">5 heatpipes</span>
+                  </div>
+                </div>
+              </div>
+              <!-- GPU -->
+              <div class="col">
+                <div class="card h-100 shadow-sm card-hover">
+                  <img src="imagenes/gpu-msi-rtx-5060ti-ventus-2x.jpg" class="card-img-top" alt="MSI RTX 5060 Ti">
+                  <div class="card-body">
+                    <h5 class="card-title">Graphics — MSI GeForce RTX 5060 Ti Ventus 2X (16GB GDDR7)</h5>
+                    <p class="card-text small text-body-secondary">DLSS 4, Reflex and RTX AI. High‑refresh 1080p and strong 1440p.</p>
+                  </div>
+                  <div class="card-footer bg-body d-flex justify-content-between align-items-center">
+                    <span class="price-badge">449.90</span>
+                    <span class="badge text-bg-light">OC Plus</span>
+                  </div>
+                </div>
+              </div>
+              <!-- SSD -->
+              <div class="col">
+                <div class="card h-100 shadow-sm card-hover">
+                  <img src="imagenes/ssd-nimbus-pro-gen4.jpg" class="card-img-top" alt="NVMe Gen4">
+                  <div class="card-body">
+                    <h5 class="card-title">Storage — NVMe SSD 1TB (Gen4, 7400MB/s)</h5>
+                    <p class="card-text small text-body-secondary">Instant boots and loads for your OS and main titles.</p>
+                  </div>
+                  <div class="card-footer bg-body d-flex justify-content-between align-items-center">
+                    <span class="price-badge">89.95</span>
+                    <span class="badge text-bg-light">Heatsink‑friendly</span>
+                  </div>
+                </div>
+              </div>
+              <!-- HDD -->
+              <div class="col">
+                <div class="card h-100 shadow-sm card-hover">
+                  <img src="imagenes/hdd-seagate-barracuda.jpg" class="card-img-top" alt="Seagate 1TB">
+                  <div class="card-body">
+                    <h5 class="card-title">Storage — HDD 1TB (Seagate Barracuda)</h5>
+                    <p class="card-text small text-body-secondary">Room for recordings, projects and media.</p>
+                  </div>
+                  <div class="card-footer bg-body d-flex justify-content-between align-items-center">
+                    <span class="price-badge">64.09</span>
+                    <span class="badge text-bg-light">7200 RPM</span>
+                  </div>
+                </div>
+              </div>
+              <!-- PSU -->
+              <div class="col">
+                <div class="card h-100 shadow-sm card-hover">
+                  <img src="imagenes/psu-msi-mag-a750gl.jpg" class="card-img-top" alt="MSI A750GL">
+                  <div class="card-body">
+                    <h5 class="card-title">Power — MSI MAG A750GL PCIe 5 II (ATX 3.1)</h5>
+                    <p class="card-text small text-body-secondary">Gold efficiency, 12VHPWR and modular cabling.</p>
+                  </div>
+                  <div class="card-footer bg-body d-flex justify-content-between align-items-center">
+                    <span class="price-badge">84.90</span>
+                    <span class="badge text-bg-light">80+ Gold</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Case -->
+              <div class="col">
+                <div class="card h-100 shadow-sm card-hover">
+                  <img src="imagenes/case-tempest-garrison.jpg" class="card-img-top" alt="Tempest Garrison">
+                  <div class="card-body">
+                    <h5 class="card-title">Case — Tempest Garrison ARGB (ATX)</h5>
+                    <p class="card-text small text-body-secondary">Airflow front‑panel, tempered glass and tidy cable routes.</p>
+                  </div>
+                  <div class="card-footer bg-body d-flex justify-content-between align-items-center">
+                    <span class="price-badge">50.99</span>
+                    <span class="badge text-bg-light">ARGB fans</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Estimator / sticky panel -->
+          <div class="col-lg-4 mt-4 mt-lg-0">
+            <div class="sticky-cta">
+              <div class="card shadow-soft">
+                <div class="card-body">
+                  <h5 class="card-title d-flex justify-content-between align-items-center">
+                    Quick Estimator
+                    <i class="bi bi-calculator"></i>
+                  </h5>
+                  <p class="small text-body-secondary mb-3">Toggle upgrades to preview a live total.</p>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="opt32">
+                    <label class="form-check-label" for="opt32">Upgrade to 32GB DDR5 (+€65)</label>
+                  </div>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="optNvme">
+                    <label class="form-check-label" for="optNvme">Add second NVMe 1TB (+€80)</label>
+                  </div>
+                  <div class="form-check mb-3">
+                    <input class="form-check-input" type="checkbox" id="optGpu">
+                    <label class="form-check-label" for="optGpu">Triple‑fan GPU variant (+€40)</label>
+                  </div>
+                  <div class="d-flex justify-content-between">
+                    <span class="fw-semibold">Base Subtotal</span>
+                    <span id="base" class="fw-bold">1251.70</span>
+                  </div>
+                  <hr>
+                  <div class="d-flex justify-content-between fs-5">
+                    <span class="fw-semibold">Estimated Total</span>
+                    <span id="total" class="fw-bold text-primary">1251.70</span>
+                  </div>
+                  <button class="btn btn-primary w-100 mt-3"><i class="bi bi-bag-check me-2"></i>Get This Build</button>
+                </div>
+              </div>
+              <div class="alert alert-warning mt-3 small mb-0" role="alert">
+                Prices are indicative. Replace with your live quotes before publishing.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="py-5 bg-body-tertiary">
+      <div class="container">
+        <div class="row g-3 spec-grid">
+          <div class="col-md-4 p-3 bg-white shadow-sm">
+            <h6 class="text-uppercase text-primary">No bottlenecks</h6>
+            <p class="mb-0 small text-body-secondary">Well‑matched CPU and GPU for high refresh rates without wasted headroom.</p>
+          </div>
+          <div class="col-md-4 p-3 bg-white shadow-sm">
+            <h6 class="text-uppercase text-primary">Instant loads</h6>
+            <p class="mb-0 small text-body-secondary">Gen4 NVMe keeps your apps and games snappy.</p>
+          </div>
+          <div class="col-md-4 p-3 bg-white shadow-sm">
+            <h6 class="text-uppercase text-primary">Clean upgrades</h6>
+            <p class="mb-0 small text-body-secondary">Easy path to 32/64GB RAM, extra NVMe, and larger GPUs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="py-5">
+      <div class="container">
+        <h2 class="fw-bold mb-3">Image Gallery</h2>
+        <div id="pcCarousel" class="carousel slide shadow-soft rounded overflow-hidden">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="imagenes/angle-front.jpg" class="d-block w-100" alt="Front view">
+            </div>
+            <div class="carousel-item">
+              <img src="imagenes/angle-side.jpg" class="d-block w-100" alt="Side view">
+            </div>
+            <div class="carousel-item">
+              <img src="imagenes/inside-cable.jpg" class="d-block w-100" alt="Interior">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#pcCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#pcCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="py-5 bg-body-tertiary">
+      <div class="container">
+        <h2 class="fw-bold mb-4">FAQ</h2>
+        <div class="accordion" id="faqAcc">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="q1">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a1" aria-expanded="true" aria-controls="a1">
+                Can I stream and game at the same time?
+              </button>
+            </h2>
+            <div id="a1" class="accordion-collapse collapse show" data-bs-parent="#faqAcc">
+              <div class="accordion-body small text-body-secondary">
+                Yes. P‑cores push frames while E‑cores handle background tasks. For heavy multitasking or mods, consider 32GB RAM.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="q2">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2" aria-expanded="false" aria-controls="a2">
+                Is 16GB RAM enough?
+              </button>
+            </h2>
+            <div id="a2" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+              <div class="accordion-body small text-body-secondary">
+                For most games, yes. Creators and heavy multitaskers benefit from 32GB. This board makes upgrading easy.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="q3">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a3" aria-expanded="false" aria-controls="a3">
+                Is 750W enough for this GPU?
+              </button>
+            </h2>
+            <div id="a3" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+              <div class="accordion-body small text-body-secondary">
+                Yes. 80+ Gold 750W with native 12VHPWR offers plenty of headroom and clean cabling.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 border-top">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center">
+      <p class="mb-0 text-body-secondary small">&copy; 2025 Ultimate Build.</p>
+      <a href="#top" class="btn btn-sm btn-outline-secondary"><i class="bi bi-arrow-up-short me-1"></i>Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Estimator
+    const base = 1251.70;
+    const deltas = {{ ram32:65, nvme2:80, gpuTrip:40 }};
+    const opt32 = document.getElementById('opt32');
+    const optNvme = document.getElementById('optNvme');
+    const optGpu = document.getElementById('optGpu');
+    const totalEl = document.getElementById('total');
+    function compute() {{
+      let t = base + (opt32.checked?deltas.ram32:0) + (optNvme.checked?deltas.nvme2:0) + (optGpu.checked?deltas.gpuTrip:0);
+      totalEl.textContent = new Intl.NumberFormat(undefined, {{style:'currency', currency:'EUR'}}).format(t);
+    }}
+    opt32.addEventListener('change', compute);
+    optNvme.addEventListener('change', compute);
+    optGpu.addEventListener('change', compute);
+    compute();
+
+    // Theme toggle
+    const themeBtn = document.getElementById('themeToggle');
+    const root = document.documentElement;
+    themeBtn.addEventListener('click', () => {{
+      const current = root.getAttribute('data-bs-theme') || 'light';
+      const next = current === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-bs-theme', next);
+      themeBtn.innerHTML = next === 'dark' ? '<i class="bi bi-sun me-1"></i> Theme' : '<i class="bi bi-moon-stars me-1"></i> Theme';
+    }});
+  </script>
+</body>
+</html>
